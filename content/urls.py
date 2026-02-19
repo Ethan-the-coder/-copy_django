@@ -21,10 +21,17 @@ from content import views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('index/', views.index, name='index'),
+    path('about/', views.about, name='about'),
+    path('contact/', views.contact, name='contact'),
+    path('services/', views.services, name='services'),
+    path('portfolio/', views.portfolio, name='portfolio'),
+    path('team/', views.team, name='team'),
+    path('hero/', views.hero, name='hero'),
     path('error/', views.error, name='error'),
     path('privacy/', views.privacy, name='privacy'),
     path('terms/', views.terms, name='terms'),
     path('starterpage/', views.starter_page, name='starter_page'),
     path('servicedetails/', views.service_details, name='service_details'),
     path('portfoliodetails/', views.portfolio_details, name='portfolio_details'),
+
 ]
