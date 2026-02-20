@@ -1,10 +1,44 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
+{% extends 'base.html' %}
+
+{% block title %}
+    About
+{% endblock %}
+{% block content %}
+
+
+
+
+
+
+<!--<!DOCTYPE html>-->
+<!--<html lang="en">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title>Title</title>-->
+<!--</head>-->
+<!--<body>-->
+
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title">
+<!--      <div class="breadcrumbs">-->
+<!--        <nav aria-label="breadcrumb">-->
+<!--          <ol class="breadcrumb">-->
+<!--            <li class="breadcrumb-item"><a href="#"><i class="bi bi-house"></i> Home</a></li>-->
+<!--            <li class="breadcrumb-item"><a href="#">Category</a></li>-->
+<!--            <li class="breadcrumb-item active current">About Us</li>-->
+<!--          </ol>-->
+<!--        </nav>-->
+<!--      </div>-->
+
+      <div class="title-wrapper">
+        <h1>Get to know us</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+      </div>
+    </div><!-- End Page Title -->
+
 <section id="about" class="about section">
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -96,5 +130,9 @@
 
     </section><!-- /About Section -->
 
-</body>
-</html>
+    </main>
+
+<!--</body>-->
+<!--</html>-->
+
+{% endblock %}
